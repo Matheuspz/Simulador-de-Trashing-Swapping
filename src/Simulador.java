@@ -17,7 +17,7 @@ public class Simulador {
         while (x <= 20) {
 
             try {
-                Thread.sleep(3000); // espera 3 segundos
+                Thread.sleep(1000); // espera 3 segundos
             } catch (InterruptedException e) {
                 e.printStackTrace();
             }

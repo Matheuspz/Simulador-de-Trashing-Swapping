@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="simulador-trashing-swapping:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/simulador_trashing_swapping_jar</output-path>
+    <root id="archive" name="simulador-trashing-swapping.jar">
+      <element id="module-output" name="simulador-trashing-swapping" />
+    </root>
+  </artifact>
+</component>
